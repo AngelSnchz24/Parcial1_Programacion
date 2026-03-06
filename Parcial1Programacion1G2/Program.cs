@@ -90,18 +90,18 @@ namespace Parcial1Programacion1G2
             Console.WriteLine("====================================");
             Console.WriteLine();
 
-			// Crear lista de vehículos
+			// Se crea la lista de vehiculos
 			List<Vehiculo> vehiculos = new List<Vehiculo>();
 
-			// Crear objetos
-			Carro carro1 = new Carro("Honda", "Civic", 1998, 2);
-			Moto moto1 = new Moto("Kawasaki Ninja", "H2R", 2015, 998);
+			// Aqui creamos los objetos de tipo Carro y Moto
+			Carro Micarro = new Carro("Honda", "Civic", 1998, 2);
+			Moto Mimoto = new Moto("Kawasaki Ninja", "H2R", 2015, 998);
 
-			// Agregar a la lista
-			vehiculos.Add(carro1);
-			vehiculos.Add(moto1);
+			// Agregamos a la lista
+			vehiculos.Add(Micarro);
+			vehiculos.Add(Mimoto);
 
-			// Recorrer la lista
+			// Recorrenos la lista con un foreach
 			foreach (Vehiculo v in vehiculos)
 			{
 				v.MostrarInformacion();
